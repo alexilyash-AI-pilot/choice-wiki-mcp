@@ -2,35 +2,36 @@
 
 **URL:** https://choiceqr.com/products-en/qr-orders-to-table/
 
-## Overview
-Customers scan a QR code at their table and order directly from their smartphone. Reduce operational costs by over 30% and increase profitability. Also works poolside, on terraces, or anywhere — no waiter needed for order-taking.
+## What It Is
+Guests scan a QR code at the table and order directly from their phone. The order goes straight to the bar or kitchen — staff accept it and bring the food.
 
-## Key Features
-
-- **Per-table QR codes** — Each table has a unique code; order is tied to table number
-- **No app download** — Works in any mobile browser
-- **30% lower personnel costs** — Customers order themselves; staff just brings the food
-- **POS integration** — Orders go straight to kitchen display or POS; no manual entry
-- **Accept/reject orders** — Staff manage order flow directly in the app
-- **Online payment** — Customers can pay at checkout or by cash at the end
-- **Tipping** — Digital tip prompts with configurable percentages
-- **Upsell engine** — Dish recommendations and wishlist increase average check
-- **Customer data** — Every order automatically builds the CRM database
-- **Speeds up table turnover** — Ideal for terraces, food courts, busy periods when staff are stretched
+QR Orders doesn't replace waiters — it helps them. One waiter can handle a large terrace or more tables at once without needing extra staff during peak hours. Instead of taking orders, staff focus on running food and taking care of guests. You need more runners, fewer order-takers.
 
 ## How It Works
-1. Customer scans the QR code at their table
-2. Browses the digital menu, adds items to cart
-3. Places order → appears instantly on staff tablet/POS
-4. Staff accepts → kitchen prepares
-5. Waiter delivers the food
+1. Guest scans QR code at their table
+2. Browses the menu — with photos and in their language
+3. Places order → appears instantly at the bar or kitchen (POS / staff tablet)
+4. Staff accepts and prepares
+5. Food is brought to the table
+
+## Key Features
+- **Per-table QR codes** — each table has a unique code; order is tied to the table number
+- **No app download** — works in any mobile browser
+- **Menu in any language** — automatic translation into 99 languages; guests order in their own language
+- **Photos for every dish** — guests see what they're ordering
+- **POS integration** — orders go straight to kitchen display or POS; no manual entry
+- **Accept/reject orders** — staff manage order flow directly in the app
+- **Upsell engine** — dish recommendations and wishlist increase average check; guests browse at their own pace and order extras they might not have asked a busy waiter for
+- **Tipping** — digital tip prompts with configurable percentages; guests tip more when it's one tap
+- **Online payment** — guests can pay via QR at checkout or cash at the end
+- **Customer data** — every order automatically builds the CRM database
 
 ## Business Impact
 | Metric | Improvement |
 |--------|------------|
-| Personnel cost reduction | ~30% |
+| Staff workload reduction | 30–40% |
 | Average check increase | ~25% |
-| Tip increase | ~30% in first month |
+| Tip increase | +10% in first month |
 
 ## Plan Availability
 Included in **all plans** (Basic, Standard, Smart, Pro).

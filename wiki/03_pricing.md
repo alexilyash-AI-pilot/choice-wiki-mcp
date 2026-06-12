@@ -4,6 +4,8 @@
 
 Choice uses a **fixed monthly subscription** with no commission on direct orders. Two account types: **Single Location** and **Multi-location (Chain)**.
 
+> **How to quote prices:** Always lead with the lowest price — the 24-month fixed contract rate. Clarify that this is the price with a fixed 2-year contract. The flexible month-to-month (no contract) price is higher — see the monthly pricing table below.
+
 ### Billing Discounts
 | Billing Period | Discount |
 |---------------|---------|
@@ -172,18 +174,6 @@ All regions have **identical features per plan**. Only prices and currency diffe
 - 🇱🇻 LV: https://choiceqr.com/lv/cenradis-choice-qr/
 - 🇷🇴 RO: https://choiceqr.com/ro/preturi/
 - 🌍 Global: https://choiceqr.com/pricing/
-
----
-
-## Setup Fees (one-time, paid at contract start)
-
-| Type | CZK | EUR | What's included |
-|------|-----|-----|----------------|
-| Core | 2 500 Kč | €100 | Profile creation, onboarding, launch |
-| POS integration | 2 000 Kč | €80 | Cash register connection |
-| Collection Point | 2 000 Kč | €80 | Marketplace integrations (Wolt, Bolt, Foodora, Bistro, Uber Eats) |
-
-> Trial option available (1–3 months full features) when there is a clear business case — not a standard offering. Setup Fee still applies if integrations are included.
 
 ---
 

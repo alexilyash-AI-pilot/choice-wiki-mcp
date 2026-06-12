@@ -16,46 +16,31 @@ A simple, visually attractive restaurant website with own domain, automatic tran
 
 ## Key Features
 - **Mobile-first design** — 90% of users browse via mobile; fully responsive
+- **Full branding & customization** — logo, colors, fonts match the restaurant's brand; no designers or developers needed
+- **No technical knowledge required** — drag-and-drop page management, all changes made directly in admin panel
 - **Integrated ordering** — Delivery and takeaway built in, no third-party plugins
 - **Own domain** — e.g. myrestaurant.com
 - **SEO optimized** — built-in tools, meta tags, Google integration
 - **99-language auto-translation** — international guests served instantly
 - **Promotional banners** — deals, happy hours, seasonal offers
-- **POS integration** — orders flow directly to Poster, Syrve, R-Keeper, Storyous, Dotykačka, etc.
 - **Payment methods** — bank cards, Apple Pay, Google Pay
 - **Multi-location** — one admin panel for all branches
 - **One editor for everything** — changes to menu sync to website, QR, delivery, and platforms
 
-## Pain → Solution
-| Owner says | Choice solution |
-|-----------|----------------|
-| "We don't have a website, people can't find us." | Modern SEO-optimized website, live in 48 hours |
-| "Our old website looks bad on mobile." | Mobile-first design, fully responsive |
-| "I update the menu separately on web, delivery, and QR." | One editor, syncs everywhere |
-| "I pay an IT firm for every small change." | Self-managed admin panel, no IT needed |
-| "I have separate suppliers for web, delivery, and reservations." | All in one system |
+## Business Impact
+| Metric | Improvement |
+|--------|------------|
+| Website development costs | 100% reduction |
+| Designer and layout costs | 100% reduction |
+| Website maintenance costs (domain/hosting) | 95% reduction |
+| Online orders increase | up to 30% |
+| Order processing time | 20% faster |
 
-## Use Cases
-- Small café — simple presentation with menu and contact
-- Pizzeria — web connected to online delivery and reservations
-- Chain — each branch has its own page + main chain website
-- Wine bar — event promotion via banners and links
+## Who Uses It
+Restaurants, bars, cafés, and chains of any size.
 
 ## Real Example
-A pizzeria has only Instagram and an old website; they update the menu separately on the website, Wolt, and QR. They launch a Choice website with their own domain — menu is edited in one place and syncs everywhere. New customers find them on Google and everything looks professional in their brand.
-
-## Sales Arguments
-**Strong:**
-- Great value — professional website for a reasonable monthly fee
-- One editor for all menus: web, delivery, QR, platforms
-- Free management and support 7 days/week
-- Website in your brand with your own domain
-- We create, set up, and train — no IT involvement
-
-**Common objections:**
-- *"We only have Instagram, don't need a website."* → Instagram is great for loyal customers, but new customers search on Google and expect a professional website with menu and info in one place.
-- *"We have a custom website."* → Our approach is different — everything is connected and you manage it yourself. Let's compare costs and show a demo in your brand.
-- *"We have a small budget, website isn't a priority."* → Website with own domain is included from BASIC — you can start with it and add features later.
+A sushi place has only Instagram and an old website. They launch a Choice website with their own domain — menu is edited in one place, new customers find them on Google, and everything looks professional in their brand. No IT firm, no developer needed.
 
 ## Plan Availability
 | Plan | What's included |
@@ -65,9 +50,3 @@ A pizzeria has only Instagram and an old website; they update the menu separatel
 | SMART / PRO | Full website with own domain + all features |
 | Module | Available as standalone add-on |
 
-## Reference Sites
-- [U Franka](https://ufranka.sk/)
-- [Fatty Patty](https://fatty-patty.sk/menu)
-- [INFINITY Music Bar](https://infinitymusicbar.cz/menu)
-- [Cafe 80's](https://cafe80.cz/menu)
-- [Pizza Bombastica](https://pizzabombastica.cz/)

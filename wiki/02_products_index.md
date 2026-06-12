@@ -2,6 +2,8 @@
 
 Choice offers a fully integrated suite of products. All products are managed from a single admin panel and the **Choice Business** mobile app.
 
+**Built for chains:** Choice supports full multi-location management — menu, pricing, promotions, analytics, and loyalty can all be managed centrally across all locations from one admin panel.
+
 ## Product List
 
 | Product | What it does | Plans |
@@ -21,9 +23,9 @@ Choice offers a fully integrated suite of products. All products are managed fro
 
 ## Key Integrations
 
-- **Delivery Marketplaces:** Wolt, Bolt, Glovo, Uber Eats, Foodora, Just Eat Takeaway
-- **On-demand Couriers:** Wolt Drive, Stuart, Glovo on-demand, Uber Direct, Foodora Go
-- **POS Systems:** Poster, Syrve (iiko), Serviop, Profit, Compucash, R-Keeper, Dotykačka, Storyous
-- **Payments:** Card, Apple Pay, Google Pay (via Adyen, Fondy, LiqPay)
+- **Delivery Marketplaces:** Wolt, Bolt Food, Foodora, Glovo, Uber Eats, Just Eat / Pyszne.pl, Bistro.sk, LOKO
+- **On-demand Couriers:** Wolt Drive, Stuart, Glovo On-Demand, Foodora Go, Uber Direct, Uklon (UA)
+- **POS Systems:** Poster, Dotykačka, Syrve (iiko), Servio, R-Keeper, Profit, Storyous, Restis, Compucash, ID POS, POS ID sync
+- **Payments:** All major cards (Visa, Mastercard, Amex, Maestro), Apple Pay, Google Pay — processed via Adyen, Fondy, LiqPay
 - **Marketing:** Google Analytics, Facebook Pixel, Google Tag Manager
 - **Reviews:** Google Maps, TripAdvisor

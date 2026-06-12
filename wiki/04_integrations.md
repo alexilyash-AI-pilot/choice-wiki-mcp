@@ -11,7 +11,23 @@ Choice integrates with all major food delivery platforms via **Collection Point*
 | **Glovo** | Marketplace | Orders + menu management unified |
 | **Uber Eats** | Marketplace | Orders, expand reach, no separate tablet needed |
 | **Foodora** | Marketplace | Orders and menu managed from Choice |
-| **Just Eat Takeaway** | Marketplace | Orders consolidated |
+| **Just Eat / Pyszne.pl / Bistro.sk** | Marketplace | Orders consolidated (PL, SK) |
+| **LOKO** | Marketplace | Orders consolidated (UA, LT) |
+
+### Country Availability
+
+| Platform | CZ | SK | PL | UA | EE | LT | LV | HU | RO | PT |
+|----------|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+| Wolt | ✓ | ✓ | ✓ | — | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Bolt Food | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Foodora | ✓ | ✓ | — | — | — | — | — | ✓ | — | — |
+| Glovo | — | — | ✓ | ✓ | — | — | — | — | ✓ | ✓ |
+| Uber Eats | ✓* | — | ✓ | — | — | — | — | — | — | — |
+| Just Eat / Pyszne.pl | — | — | ✓ | — | — | — | — | — | — | — |
+| Bistro.sk | — | ✓ | — | — | — | — | — | — | — | — |
+| LOKO | — | — | — | ✓ | — | ✓ | — | — | — | — |
+
+*CZ: coming soon
 
 ### How Marketplace Integration Works
 1. Restaurant connects marketplace account in Choice admin panel (provides Store ID)
@@ -27,28 +43,16 @@ Choice integrates with all major food delivery platforms via **Collection Point*
 | Service | Type | Notes |
 |---------|------|-------|
 | **Wolt Drive** | Courier dispatch | Primary — fixed price per delivery, no % commission |
-| **Foodora Go** | Courier dispatch | Coming soon — similar model to Wolt Drive |
+| **Foodora Go** | Courier dispatch | On-demand Foodora courier for direct orders |
 | **Stuart** | Courier dispatch | On-demand courier for direct orders |
 | **Glovo on-demand** | Courier dispatch | Glovo courier for non-Glovo orders |
 | **Uber Direct** | Courier dispatch | Uber courier for direct orders |
+| **Uklon** | Courier dispatch | Ukraine only |
 | **Byteberry** | Advanced dispatch | Advanced courier management and dispatching system for larger operations |
 
 Available on all plans (Basic and up).
 
-### Wolt Drive Pricing (standard rates)
-| Zone | Price |
-|------|-------|
-| Up to 1 km | 90 CZK |
-| Up to 3 km | 125 CZK |
-| Up to 6 km | 138 CZK |
-
-Restaurants can set their own **delivery fee charged to the customer** (e.g. 40 CZK), meaning real net cost can be as low as ~50 CZK.
-
-**Coverage maps:**
-- [Czech Republic Wolt Drive zones](https://www.google.com/maps/d/u/0/viewer?ll=50.60172346190127%2C13.752219787823424&z=13&mid=1QlTK5WmS-QdVUe0qjkawTnWypt3t-nE)
-- [Slovakia Wolt Drive zones](https://www.google.com/maps/d/u/0/viewer?mid=13T2nFB_SmMupPjMv34_YqSIXRjuUMCM&ll=48.70032260312576%2C19.2761215859375&z=9)
-
-**Own couriers:** also supported — orders dispatched via a Telegram group to couriers.
+**Own couriers:** restaurants can also connect their own courier fleet through Choice — orders are dispatched and managed directly from the platform.
 
 Available on all plans (Basic and up).
 
@@ -62,12 +66,15 @@ Available on all plans (Basic and up).
 | **Storyous** | ⭐ Primary | Most reliable — recommended first |
 | **Poster** | Secondary | Full integration |
 | **Syrve (iiko)** | Secondary | Full integration |
+| **Servio** | Secondary | Full integration |
 | **R-Keeper** | Secondary | Full integration |
-| **ArchiePro** | Secondary | Full integration |
-| **RestSys** | Secondary | Full integration |
-| **Ica** | Secondary | Full integration |
-| **POSnet** | Secondary | Full integration |
+| **Profit** | Secondary | Full integration |
+| **Restis** | Secondary | Full integration |
 | **Compucash** | Secondary | Full integration |
+| **ID POS** | Secondary | Full integration |
+| **POS ID sync** | Secondary | Full integration |
+
+**Open API:** Choice offers an open API with 50+ integrations available. Restaurants and partners can also connect their own custom systems via the API.
 
 > **Note:** Dotykačka and Storyous are the most stable integrations — always offer these first. Other POS integrations exist but are less stable; discuss with an experienced colleague before selling them.
 
@@ -89,10 +96,9 @@ Available on all plans (Basic and up).
 | Processor | Region | Methods |
 |-----------|--------|---------|
 | **Adyen** | Global | Card, Apple Pay, Google Pay, 3DS |
-| **Fondy** | UA, Eastern Europe | Card, Apple Pay, Google Pay |
 | **LiqPay** | Ukraine | Card, bank transfer |
 
-Supported payment methods: **Bank cards, Apple Pay, Google Pay, Cash** (Smart & Pro plans).
+Supported payment methods: **All major cards (Visa, Mastercard, Amex, Maestro), Apple Pay, Google Pay, Cash** (Smart & Pro plans).
 
 ---
 
@@ -101,11 +107,26 @@ Supported payment methods: **Bank cards, Apple Pay, Google Pay, Cash** (Smart & 
 | Tool | What it connects |
 |------|----------------|
 | **Google Analytics** | Website traffic and conversion tracking |
-| **Facebook Pixel** | Ad conversion tracking and retargeting |
 | **Google Tag Manager** | Tag management for all tracking scripts |
 | **Google Search Console** | SEO performance monitoring |
 | **Google Maps** | Automatic positive review forwarding |
+| **Google Reservations** | Table booking widget synced with Google Search / Maps |
+| **Google My Business Feed** | Menu and info sync to Google listing |
+| **Facebook Page** | Menu and ordering integrated with Facebook presence |
+| **Facebook Pixel** | Ad conversion tracking and retargeting |
 | **TripAdvisor** | Review sharing |
+
+---
+
+## AI / LLM Integrations
+
+Choice is AI-native and integrates with leading AI models to power its smart features (menu management, marketing content, analytics assistant, review replies, translations).
+
+| Provider | Models |
+|----------|--------|
+| **Anthropic** | Claude |
+| **OpenAI** | GPT-4 and family |
+| **Google** | Gemini |
 
 ---
 

@@ -4,7 +4,7 @@
 **URL:** https://choiceqr.com/products-en/marketing-for-restaurants/
 
 ## TL;DR
-Automatically collect feedback after every order or visit. Positive reviews are routed to Google/TripAdvisor; negative ones go privately to the manager. **Main pain:** unhappy guests post publicly before the restaurant can react. **Main argument:** more Google reviews, fewer public complaints.
+Automatically collect feedback after every order, visit, or reservation. Positive reviews are routed to Google; negative ones go privately to the manager. Main benefit: more Google reviews, fewer public complaints.
 
 ## What It Is
 Smart review funnel: after each order or visit, the guest is automatically prompted for feedback. The system filters by sentiment and routes accordingly.
@@ -12,12 +12,12 @@ Smart review funnel: after each order or visit, the guest is automatically promp
 ## Key Features
 
 **Review Collection**
-- Automatic feedback request after order or visit (QR, app, or email)
+- Automatic feedback request after every order, visit, or reservation
 - Anonymous or identified submissions
 - No manual follow-up needed
 
 **Smart Routing**
-- Positive → prompted to share on Google / TripAdvisor / website
+- Positive → prompted to share on Google / website
 - Negative → goes to manager inbox privately for resolution
 
 **Notifications**
@@ -30,8 +30,7 @@ Smart review funnel: after each order or visit, the guest is automatically promp
 - Filter by rating, date, channel
 
 **Integrations**
-- Google Maps — automatic positive review forwarding
-- TripAdvisor
+- Google Maps — positive reviews forwarded automatically; improves Google rating over time
 - Review display on Choice website and mobile app
 
 ## How It Works

@@ -3,7 +3,7 @@
 ## General
 
 **Q: What is Choice?**
-Choice is an all-in-one digital platform for restaurants, bars, cafés, and hotels. It provides online ordering, QR menus, table ordering, payments, reservations, delivery integrations, CRM, and loyalty — all from a single admin panel at a fixed monthly price.
+Choice is an all-in-one AI-native platform for restaurants, bars, cafés, and ghost kitchens. It provides online ordering, QR menus, table ordering, payments, reservations, delivery integrations, CRM, and loyalty — all from a single admin panel at a fixed monthly price.
 
 **Q: How is Choice different from Wolt/Glovo/Uber Eats?**
 Marketplaces charge 25–35% commission per order. Choice lets restaurants take direct orders through their own website or app at 0% commission. Choice also integrates WITH those marketplaces via Collection Point so you can manage all orders in one place.
@@ -15,7 +15,7 @@ The website and QR menu are ready within 48 hours of registration. Full setup in
 Yes, 14 days free, no credit card required.
 
 **Q: Does Choice work in my country?**
-Choice operates in: Czech Republic, Slovakia, Poland, Ukraine, Hungary, Estonia, Lithuania, Latvia, Romania, Germany, Ireland, and globally. Check choiceqr.com for your region.
+Choice operates in 10 countries: Czech Republic, Slovakia, Poland, Ukraine, Hungary, Estonia, Lithuania, Latvia, Romania, and Portugal. Check choiceqr.com for your region.
 
 ---
 
@@ -48,7 +48,7 @@ No. All QR menu and ordering features work in any mobile browser — no app down
 Yes — that's what Collection Point does. Available on Smart & Pro plans, or as a €40/mo add-on on Basic/Standard.
 
 **Q: Which POS systems does Choice integrate with?**
-Poster, Syrve (iiko), Serviop, Profit, Compucash, R-Keeper, Dotykačka, Storyous, and others.
+Dotykačka, Storyous, Poster, Syrve (iiko), Servio, R-Keeper, Profit, Restis, Compucash, ID POS, and others. Choice also offers an open API with 50+ integrations available.
 
 **Q: Can guests split the bill with QR payment?**
 Yes. The QR Payment feature supports bill splitting per item and per person, with individual tipping.
@@ -73,19 +73,29 @@ Choice automatically translates your menu into 99 languages using AI translation
 Go to Admin Panel → Integrations → Marketplace → Wolt. Enter your Wolt Store ID. Your Choice menu will sync to Wolt automatically.
 
 **Q: What payment methods are supported?**
-Bank cards (Visa, Mastercard), Apple Pay, Google Pay, and cash (Smart & Pro plans).
+All major cards (Visa, Mastercard, Amex, Maestro), Apple Pay, Google Pay, and cash (Smart & Pro plans).
 
----
+**Q: When do order payments reach my bank account?**
+Within 48 hours. Payments are processed via Adyen and transferred directly to your bank account.
 
-## Support
+**Q: Why is the QR payment fee lower than the delivery fee?**
+QR payments are in-house transactions — the guest pays on-site, and these are simpler and cheaper to process. Delivery orders involve more steps (order, preparation, courier handoff, delivery), more integrations, and higher chargeback risk — so the processing cost is slightly higher.
 
-**Q: How do I get help?**
-- Email: supportglobal@choiceqr.com
-- Phone / WhatsApp: +3726104194
-- Telegram: @ChoiceSupport_global_bot
-- Support hours: Monday–Sunday, 10:00–22:00 EEST
+**Q: Can I set different prices on my own website vs. delivery marketplaces?**
+Yes. The Choice menu editor supports separate pricing per channel.
 
-**Q: What support level do I get on each plan?**
-- Basic & Standard: Standard support
-- Smart: Priority support
-- Pro: Dedicated Key Account Manager (CSM)
+**Q: Can orders go directly to my POS without using the Choice Business app?**
+Yes — for QR table orders, the system can be integrated so orders flow directly into the POS. For delivery and takeaway, we recommend keeping the Choice Business app for order management and prep time control.
+
+**Q: Do I need to be on Wolt marketplace to use Wolt Drive couriers?**
+No. Wolt Drive can be used for your own direct orders without being listed on the Wolt marketplace — you get courier delivery without giving Wolt any commission.
+
+**Q: Who owns the customer data?**
+You do. All customer data collected through Choice (names, contacts, order history) belongs to the restaurant and is fully accessible in your CRM. You can use it for marketing, newsletters, and retention campaigns in line with GDPR.
+
+**Q: Am I locked into a long contract?**
+No — we offer flexible contract lengths. Longer commitments get better pricing (see Pricing for details), but shorter terms are available.
+
+**Q: How long does it take to launch after signing up?**
+The contract specifies up to 21 days, but in practice the service is usually live much sooner.
+
